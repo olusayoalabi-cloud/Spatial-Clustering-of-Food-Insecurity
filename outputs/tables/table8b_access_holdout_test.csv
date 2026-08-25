@@ -1,0 +1,2 @@
+test,n_dual,n_disease,W,p,median_diff_min,ci_low,ci_high,rank_biserial
+wilcoxon_traveltime_dual_vs_disease_HELD_OUT,24,71,967,0.3267523745721723,1.650208854751119,-1.6319781251677072,5.213922611300326,-0.13497652582159625

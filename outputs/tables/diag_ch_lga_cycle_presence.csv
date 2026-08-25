@@ -1,0 +1,244 @@
+adm2_pcod2,adm2_name,adm1_name,n_cycles_analysed
+NG1801,Auyo,Jigawa,10
+NG1802,Babura,Jigawa,10
+NG1803,Biriniwa,Jigawa,10
+NG1804,Birni Kudu,Jigawa,10
+NG1805,Buji,Jigawa,10
+NG1806,Dutse,Jigawa,10
+NG1807,Gagarawa,Jigawa,10
+NG1808,Garki,Jigawa,10
+NG1809,Gumel,Jigawa,10
+NG1810,Guri,Jigawa,10
+NG1811,Gwaram,Jigawa,10
+NG1812,Gwiwa,Jigawa,10
+NG1813,Hadejia,Jigawa,10
+NG1814,Jahun,Jigawa,10
+NG1815,Kafin Hausa,Jigawa,10
+NG1816,Kaugama,Jigawa,10
+NG1817,Kazaure,Jigawa,10
+NG1818,Kiri Kasamma,Jigawa,10
+NG1819,Kiyawa,Jigawa,10
+NG1820,Maigatari,Jigawa,10
+NG1821,Malam Madori,Jigawa,10
+NG1822,Miga,Jigawa,10
+NG1823,Ringim,Jigawa,10
+NG1824,Roni,Jigawa,10
+NG1825,Sule-Tankarkar,Jigawa,10
+NG1826,Taura,Jigawa,10
+NG1827,Yankwashi,Jigawa,10
+NG1901,Birnin-Gwari,Kaduna,10
+NG1902,Chikun,Kaduna,10
+NG1903,Giwa,Kaduna,10
+NG1904,Igabi,Kaduna,10
+NG1905,Ikara,Kaduna,10
+NG1906,Jaba,Kaduna,10
+NG1907,Jema'A,Kaduna,4
+NG1907,Jema'a,Kaduna,6
+NG1908,Kachia,Kaduna,10
+NG1909,Kaduna North,Kaduna,10
+NG1910,Kaduna South,Kaduna,10
+NG1911,Kagarko,Kaduna,10
+NG1912,Kajuru,Kaduna,10
+NG1913,Kaura,Kaduna,10
+NG1914,Kauru,Kaduna,10
+NG1915,Kubau,Kaduna,10
+NG1916,Kudan,Kaduna,10
+NG1917,Lere,Kaduna,10
+NG1918,Markafi,Kaduna,10
+NG1919,Sabon-Gari,Kaduna,10
+NG1920,Sanga,Kaduna,10
+NG1921,Soba,Kaduna,10
+NG1922,Zango-Kataf,Kaduna,10
+NG1923,Zaria,Kaduna,10
+NG2001,AJINGI,Kano,1
+NG2001,Ajingi,Kano,9
+NG2002,ALBASU,Kano,1
+NG2002,Albasu,Kano,9
+NG2003,BAGWAI,Kano,1
+NG2003,Bagwai,Kano,9
+NG2004,BEBEJI,Kano,1
+NG2004,Bebeji,Kano,9
+NG2005,BICHI,Kano,1
+NG2005,Bichi,Kano,9
+NG2006,BUNKURE,Kano,1
+NG2006,Bunkure,Kano,9
+NG2007,DALA,Kano,2
+NG2007,Dala,Kano,8
+NG2008,DAMBATTA,Kano,1
+NG2008,Dambatta,Kano,9
+NG2009,DAWAKIN KUDU,Kano,1
+NG2009,Dawakin KUDU,Kano,1
+NG2009,Dawakin Kudu,Kano,8
+NG2010,DAWAKIN TOFA,Kano,1
+NG2010,Dawakin Tofa,Kano,9
+NG2011,DOGUWA,Kano,1
+NG2011,Doguwa,Kano,9
+NG2012,FAGGE,Kano,2
+NG2012,Fagge,Kano,8
+NG2013,GABASAWA,Kano,1
+NG2013,Gabasawa,Kano,9
+NG2014,GARKO,Kano,1
+NG2014,Garko,Kano,9
+NG2015,GARUM MALLAM,Kano,1
+NG2015,Garum Mallam,Kano,9
+NG2016,GAYA,Kano,1
+NG2016,Gaya,Kano,9
+NG2017,GEZAWA,Kano,1
+NG2017,Gezawa,Kano,9
+NG2018,GWALE,Kano,1
+NG2018,Gwale,Kano,9
+NG2019,GWARZO,Kano,1
+NG2019,Gwarzo,Kano,9
+NG2020,KABO,Kano,1
+NG2020,Kabo,Kano,9
+NG2021,KANO MUNICIPAL,Kano,1
+NG2021,Kano Municipal,Kano,9
+NG2022,KARAYE,Kano,1
+NG2022,Karaye,Kano,9
+NG2023,KIBIYA,Kano,1
+NG2023,Kibiya,Kano,9
+NG2024,KIRU,Kano,1
+NG2024,Kiru,Kano,9
+NG2025,KUMBOTSO,Kano,1
+NG2025,Kumbotso,Kano,9
+NG2026,KUNCHI,Kano,1
+NG2026,Kunchi,Kano,9
+NG2027,KURA,Kano,1
+NG2027,Kura,Kano,9
+NG2028,MADOBI,Kano,1
+NG2028,Madobi,Kano,9
+NG2029,Makoda,Kano,10
+NG2030,MINJIBIR,Kano,1
+NG2030,Minjibir,Kano,9
+NG2031,Nasarawa,Kano,10
+NG2032,RANO,Kano,1
+NG2032,Rano,Kano,9
+NG2033,RIMIN GADO,Kano,1
+NG2033,Rimin Gado,Kano,9
+NG2034,ROGO,Kano,1
+NG2034,Rogo,Kano,9
+NG2035,SHANONO,Kano,1
+NG2035,Shanono,Kano,9
+NG2036,SUMAILA,Kano,1
+NG2036,Sumaila,Kano,9
+NG2037,Takai,Kano,10
+NG2038,TARAUNI,Kano,1
+NG2038,Tarauni,Kano,9
+NG2039,TOFA,Kano,1
+NG2039,Tofa,Kano,9
+NG2040,TSANYAWA,Kano,1
+NG2040,Tsanyawa,Kano,9
+NG2041,TUDUN WADA,Kano,1
+NG2041,Tudun Wada,Kano,9
+NG2042,UNGOGO,Kano,1
+NG2042,Ungogo,Kano,9
+NG2043,WARAWA,Kano,1
+NG2043,Warawa,Kano,9
+NG2044,WUDIL,Kano,1
+NG2044,Wudil,Kano,9
+NG2101,Bakori,Katsina,10
+NG2102,Batagarawa,Katsina,10
+NG2103,Batsari,Katsina,10
+NG2104,Baure,Katsina,10
+NG2105,Bindawa,Katsina,10
+NG2106,Charanchi,Katsina,9
+NG2106,charanchi,Katsina,1
+NG2107,Dan Musa,Katsina,10
+NG2108,Dandume,Katsina,10
+NG2109,Danja,Katsina,10
+NG2110,Daura,Katsina,10
+NG2111,Dutsi,Katsina,10
+NG2112,Dutsin-Ma,Katsina,10
+NG2113,Faskari,Katsina,10
+NG2114,Funtua,Katsina,10
+NG2115,Ingawa,Katsina,10
+NG2116,Jibia,Katsina,10
+NG2117,Kafur,Katsina,10
+NG2118,Kaita,Katsina,10
+NG2119,Kankara,Katsina,10
+NG2120,Kankia,Katsina,10
+NG2121,Katsina,Katsina,10
+NG2122,Kurfi,Katsina,10
+NG2123,Kusada,Katsina,10
+NG2124,Mai'Adua,Katsina,4
+NG2124,Mai'adua,Katsina,6
+NG2125,Malumfashi,Katsina,10
+NG2126,Mani,Katsina,10
+NG2127,Mashi,Katsina,10
+NG2128,Matazu,Katsina,10
+NG2129,Musawa,Katsina,10
+NG2130,Rimi,Katsina,10
+NG2131,Sabuwa,Katsina,10
+NG2132,Safana,Katsina,10
+NG2133,Sandamu,Katsina,10
+NG2134,Zango,Katsina,10
+NG2201,Aleiro,Kebbi,10
+NG2202,Arewa-Dandi,Kebbi,10
+NG2203,Argungu,Kebbi,10
+NG2204,Augie,Kebbi,10
+NG2205,Bagudo,Kebbi,10
+NG2206,Birnin Kebbi,Kebbi,10
+NG2207,Bunza,Kebbi,10
+NG2208,Dandi,Kebbi,10
+NG2209,Fakai,Kebbi,10
+NG2210,Gwandu,Kebbi,10
+NG2211,Jega,Kebbi,10
+NG2212,Kalgo,Kebbi,10
+NG2213,Koko/Besse,Kebbi,10
+NG2214,Maiyama,Kebbi,10
+NG2215,Ngaski,Kebbi,10
+NG2216,Sakaba,Kebbi,10
+NG2217,Shanga,Kebbi,10
+NG2218,Suru,Kebbi,10
+NG2219,Wasagu/Danko,Kebbi,10
+NG2220,Yauri,Kebbi,10
+NG2221,Zuru,Kebbi,10
+NG3401,Binji,Sokoto,10
+NG3402,Bodinga,Sokoto,10
+NG3403,Dange-Shuni,Sokoto,10
+NG3404,Gada,Sokoto,10
+NG3405,Gwadabawa,Sokoto,10
+NG3406,Goronyo,Sokoto,10
+NG3407,Gudu,Sokoto,10
+NG3408,Illela,Sokoto,10
+NG3409,Isa,Sokoto,10
+NG3410,Kebbe,Sokoto,10
+NG3411,Kware,Sokoto,10
+NG3412,Rabah,Sokoto,10
+NG3413,Sabon Birni,Sokoto,10
+NG3414,Shagari,Sokoto,10
+NG3415,Silame,Sokoto,10
+NG3416,Sokoto North,Sokoto,10
+NG3417,Sokoto South,Sokoto,10
+NG3418,Tambuwal,Sokoto,10
+NG3419,Tangaza,Sokoto,10
+NG3420,Tureta,Sokoto,10
+NG3421,Wamako,Sokoto,10
+NG3422,Wurno,Sokoto,10
+NG3423,Yabo,Sokoto,10
+NG3701,Anka,Zamfara,10
+NG3702,BAKURA,Zamfara,1
+NG3702,Bakura,Zamfara,9
+NG3703,BIRNIN MAGAJI,Zamfara,1
+NG3703,Birnin Magaji,Zamfara,9
+NG3704,BUKKUYUM,Zamfara,1
+NG3704,Bukkuyum,Zamfara,9
+NG3705,BUNGUDU,Zamfara,1
+NG3705,Bungudu,Zamfara,9
+NG3706,GUMMI,Zamfara,1
+NG3706,Gummi,Zamfara,9
+NG3707,GUSAU,Zamfara,1
+NG3707,Gusau,Zamfara,9
+NG3708,KAURA NAMODA,Zamfara,1
+NG3708,Kaura Namoda,Zamfara,9
+NG3709,MARADUN,Zamfara,1
+NG3709,Maradun,Zamfara,9
+NG3710,MARU,Zamfara,1
+NG3710,Maru,Zamfara,9
+NG3711,SHINKAFI,Zamfara,1
+NG3711,Shinkafi,Zamfara,9
+NG3712,TALATA MAFARA,Zamfara,1
+NG3712,Talata Mafara,Zamfara,9
+NG3713,TSAFE,Zamfara,1
+NG3713,Tsafe,Zamfara,9
+NG3714,Zurmi,Zamfara,10

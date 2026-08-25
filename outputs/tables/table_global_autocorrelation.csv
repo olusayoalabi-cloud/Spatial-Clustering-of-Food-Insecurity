@@ -1,0 +1,4 @@
+variable,label,morans_i,moran_p,gearys_c,geary_p
+v1_ch_chronicity,Food insecurity chronicity,0.7633524018458123,1e-4,0.22419528294968355,9.999999999998899e-5
+v3_malaria,Malaria incidence,0.7941195708865252,1e-4,0.19816248627075836,9.999999999998899e-5
+v4_traveltime,Walking travel time to PHC,0.40338638165972784,1e-4,0.612565441482336,9.999999999998899e-5

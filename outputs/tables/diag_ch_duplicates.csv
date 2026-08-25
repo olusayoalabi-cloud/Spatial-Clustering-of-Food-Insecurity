@@ -1,0 +1,1055 @@
+cycle_id,adm1_name,adm2_name,n_rows,pcodes
+2020_Jun-Aug,Jigawa,Auyo,3,NG1801
+2020_Jun-Aug,Jigawa,Babura,3,NG1802
+2020_Jun-Aug,Jigawa,Biriniwa,3,NG1803
+2020_Jun-Aug,Jigawa,Birni Kudu,3,NG1804
+2020_Jun-Aug,Jigawa,Buji,3,NG1805
+2020_Jun-Aug,Jigawa,Dutse,3,NG1806
+2020_Jun-Aug,Jigawa,Gagarawa,3,NG1807
+2020_Jun-Aug,Jigawa,Garki,3,NG1808
+2020_Jun-Aug,Jigawa,Gumel,3,NG1809
+2020_Jun-Aug,Jigawa,Guri,3,NG1810
+2020_Jun-Aug,Jigawa,Gwaram,3,NG1811
+2020_Jun-Aug,Jigawa,Gwiwa,3,NG1812
+2020_Jun-Aug,Jigawa,Hadejia,3,NG1813
+2020_Jun-Aug,Jigawa,Jahun,3,NG1814
+2020_Jun-Aug,Jigawa,Kafin Hausa,3,NG1815
+2020_Jun-Aug,Jigawa,Kaugama,3,NG1816
+2020_Jun-Aug,Jigawa,Kazaure,3,NG1817
+2020_Jun-Aug,Jigawa,Kiri Kasamma,3,NG1818
+2020_Jun-Aug,Jigawa,Kiyawa,3,NG1819
+2020_Jun-Aug,Jigawa,Maigatari,3,NG1820
+2020_Jun-Aug,Jigawa,Malam Madori,3,NG1821
+2020_Jun-Aug,Jigawa,Miga,3,NG1822
+2020_Jun-Aug,Jigawa,Ringim,3,NG1823
+2020_Jun-Aug,Jigawa,Roni,3,NG1824
+2020_Jun-Aug,Jigawa,Sule-Tankarkar,3,NG1825
+2020_Jun-Aug,Jigawa,Taura,3,NG1826
+2020_Jun-Aug,Jigawa,Yankwashi,3,NG1827
+2020_Jun-Aug,Kaduna,Birnin-Gwari,3,NG1901
+2020_Jun-Aug,Kaduna,Chikun,3,NG1902
+2020_Jun-Aug,Kaduna,Giwa,3,NG1903
+2020_Jun-Aug,Kaduna,Igabi,3,NG1904
+2020_Jun-Aug,Kaduna,Ikara,3,NG1905
+2020_Jun-Aug,Kaduna,Jaba,3,NG1906
+2020_Jun-Aug,Kaduna,Jema'a,3,NG1907
+2020_Jun-Aug,Kaduna,Kachia,3,NG1908
+2020_Jun-Aug,Kaduna,Kaduna North,3,NG1909
+2020_Jun-Aug,Kaduna,Kaduna South,3,NG1910
+2020_Jun-Aug,Kaduna,Kagarko,3,NG1911
+2020_Jun-Aug,Kaduna,Kajuru,3,NG1912
+2020_Jun-Aug,Kaduna,Kaura,3,NG1913
+2020_Jun-Aug,Kaduna,Kauru,3,NG1914
+2020_Jun-Aug,Kaduna,Kubau,3,NG1915
+2020_Jun-Aug,Kaduna,Kudan,3,NG1916
+2020_Jun-Aug,Kaduna,Lere,3,NG1917
+2020_Jun-Aug,Kaduna,Markafi,3,NG1918
+2020_Jun-Aug,Kaduna,Sabon-Gari,3,NG1919
+2020_Jun-Aug,Kaduna,Sanga,3,NG1920
+2020_Jun-Aug,Kaduna,Soba,3,NG1921
+2020_Jun-Aug,Kaduna,Zango-Kataf,3,NG1922
+2020_Jun-Aug,Kaduna,Zaria,3,NG1923
+2020_Jun-Aug,Katsina,Bakori,3,NG2101
+2020_Jun-Aug,Katsina,Batagarawa,3,NG2102
+2020_Jun-Aug,Katsina,Batsari,3,NG2103
+2020_Jun-Aug,Katsina,Baure,3,NG2104
+2020_Jun-Aug,Katsina,Bindawa,3,NG2105
+2020_Jun-Aug,Katsina,Charanchi,3,NG2106
+2020_Jun-Aug,Katsina,Dan Musa,3,NG2107
+2020_Jun-Aug,Katsina,Dandume,3,NG2108
+2020_Jun-Aug,Katsina,Danja,3,NG2109
+2020_Jun-Aug,Katsina,Daura,3,NG2110
+2020_Jun-Aug,Katsina,Dutsi,3,NG2111
+2020_Jun-Aug,Katsina,Dutsin-Ma,3,NG2112
+2020_Jun-Aug,Katsina,Faskari,3,NG2113
+2020_Jun-Aug,Katsina,Funtua,3,NG2114
+2020_Jun-Aug,Katsina,Ingawa,3,NG2115
+2020_Jun-Aug,Katsina,Jibia,3,NG2116
+2020_Jun-Aug,Katsina,Kafur,3,NG2117
+2020_Jun-Aug,Katsina,Kaita,3,NG2118
+2020_Jun-Aug,Katsina,Kankara,3,NG2119
+2020_Jun-Aug,Katsina,Kankia,3,NG2120
+2020_Jun-Aug,Katsina,Katsina,3,NG2121
+2020_Jun-Aug,Katsina,Kurfi,3,NG2122
+2020_Jun-Aug,Katsina,Kusada,3,NG2123
+2020_Jun-Aug,Katsina,Mai'adua,3,NG2124
+2020_Jun-Aug,Katsina,Malumfashi,3,NG2125
+2020_Jun-Aug,Katsina,Mani,3,NG2126
+2020_Jun-Aug,Katsina,Mashi,3,NG2127
+2020_Jun-Aug,Katsina,Matazu,3,NG2128
+2020_Jun-Aug,Katsina,Musawa,3,NG2129
+2020_Jun-Aug,Katsina,Rimi,3,NG2130
+2020_Jun-Aug,Katsina,Sabuwa,3,NG2131
+2020_Jun-Aug,Katsina,Safana,3,NG2132
+2020_Jun-Aug,Katsina,Sandamu,3,NG2133
+2020_Jun-Aug,Katsina,Zango,3,NG2134
+2020_Jun-Aug,Kebbi,Aleiro,3,NG2201
+2020_Jun-Aug,Kebbi,Arewa-Dandi,3,NG2202
+2020_Jun-Aug,Kebbi,Argungu,3,NG2203
+2020_Jun-Aug,Kebbi,Augie,3,NG2204
+2020_Jun-Aug,Kebbi,Bagudo,3,NG2205
+2020_Jun-Aug,Kebbi,Birnin Kebbi,3,NG2206
+2020_Jun-Aug,Kebbi,Bunza,3,NG2207
+2020_Jun-Aug,Kebbi,Dandi,3,NG2208
+2020_Jun-Aug,Kebbi,Fakai,3,NG2209
+2020_Jun-Aug,Kebbi,Gwandu,3,NG2210
+2020_Jun-Aug,Kebbi,Jega,3,NG2211
+2020_Jun-Aug,Kebbi,Kalgo,3,NG2212
+2020_Jun-Aug,Kebbi,Koko/Besse,3,NG2213
+2020_Jun-Aug,Kebbi,Maiyama,3,NG2214
+2020_Jun-Aug,Kebbi,Ngaski,3,NG2215
+2020_Jun-Aug,Kebbi,Sakaba,3,NG2216
+2020_Jun-Aug,Kebbi,Shanga,3,NG2217
+2020_Jun-Aug,Kebbi,Suru,3,NG2218
+2020_Jun-Aug,Kebbi,Wasagu/Danko,3,NG2219
+2020_Jun-Aug,Kebbi,Yauri,3,NG2220
+2020_Jun-Aug,Kebbi,Zuru,3,NG2221
+2020_Jun-Aug,Sokoto,Binji,3,NG3401
+2020_Jun-Aug,Sokoto,Bodinga,3,NG3402
+2020_Jun-Aug,Sokoto,Dange-Shuni,3,NG3403
+2020_Jun-Aug,Sokoto,Gada,3,NG3404
+2020_Jun-Aug,Sokoto,Goronyo,3,NG3406
+2020_Jun-Aug,Sokoto,Gudu,3,NG3407
+2020_Jun-Aug,Sokoto,Gwadabawa,3,NG3405
+2020_Jun-Aug,Sokoto,Illela,3,NG3408
+2020_Jun-Aug,Sokoto,Isa,3,NG3409
+2020_Jun-Aug,Sokoto,Kebbe,3,NG3410
+2020_Jun-Aug,Sokoto,Kware,3,NG3411
+2020_Jun-Aug,Sokoto,Rabah,3,NG3412
+2020_Jun-Aug,Sokoto,Sabon Birni,3,NG3413
+2020_Jun-Aug,Sokoto,Shagari,3,NG3414
+2020_Jun-Aug,Sokoto,Silame,3,NG3415
+2020_Jun-Aug,Sokoto,Sokoto North,3,NG3416
+2020_Jun-Aug,Sokoto,Sokoto South,3,NG3417
+2020_Jun-Aug,Sokoto,Tambuwal,3,NG3418
+2020_Jun-Aug,Sokoto,Tangaza,3,NG3419
+2020_Jun-Aug,Sokoto,Tureta,3,NG3420
+2020_Jun-Aug,Sokoto,Wamako,3,NG3421
+2020_Jun-Aug,Sokoto,Wurno,3,NG3422
+2020_Jun-Aug,Sokoto,Yabo,3,NG3423
+2021_Jun-Aug,Katsina,Daura,3,NG2110
+2021_Jun-Aug,Katsina,Funtua,3,NG2114
+2021_Jun-Aug,Katsina,Katsina,3,NG2121
+2020_Jun-Aug,Kano,Ajingi,2,NG2001
+2020_Jun-Aug,Kano,Albasu,2,NG2002
+2020_Jun-Aug,Kano,Bagwai,2,NG2003
+2020_Jun-Aug,Kano,Bebeji,2,NG2004
+2020_Jun-Aug,Kano,Bichi,2,NG2005
+2020_Jun-Aug,Kano,Bunkure,2,NG2006
+2020_Jun-Aug,Kano,Dala,2,NG2007
+2020_Jun-Aug,Kano,Dambatta,2,NG2008
+2020_Jun-Aug,Kano,Dawakin Kudu,2,NG2009
+2020_Jun-Aug,Kano,Dawakin Tofa,2,NG2010
+2020_Jun-Aug,Kano,Doguwa,2,NG2011
+2020_Jun-Aug,Kano,Fagge,2,NG2012
+2020_Jun-Aug,Kano,Gabasawa,2,NG2013
+2020_Jun-Aug,Kano,Garko,2,NG2014
+2020_Jun-Aug,Kano,Garum Mallam,2,NG2015
+2020_Jun-Aug,Kano,Gaya,2,NG2016
+2020_Jun-Aug,Kano,Gezawa,2,NG2017
+2020_Jun-Aug,Kano,Gwale,2,NG2018
+2020_Jun-Aug,Kano,Gwarzo,2,NG2019
+2020_Jun-Aug,Kano,Kabo,2,NG2020
+2020_Jun-Aug,Kano,Kano Municipal,2,NG2021
+2020_Jun-Aug,Kano,Karaye,2,NG2022
+2020_Jun-Aug,Kano,Kibiya,2,NG2023
+2020_Jun-Aug,Kano,Kiru,2,NG2024
+2020_Jun-Aug,Kano,Kumbotso,2,NG2025
+2020_Jun-Aug,Kano,Kunchi,2,NG2026
+2020_Jun-Aug,Kano,Kura,2,NG2027
+2020_Jun-Aug,Kano,Madobi,2,NG2028
+2020_Jun-Aug,Kano,Makoda,2,NG2029
+2020_Jun-Aug,Kano,Minjibir,2,NG2030
+2020_Jun-Aug,Kano,Nasarawa,2,NG2031
+2020_Jun-Aug,Kano,Rano,2,NG2032
+2020_Jun-Aug,Kano,Rimin Gado,2,NG2033
+2020_Jun-Aug,Kano,Rogo,2,NG2034
+2020_Jun-Aug,Kano,Shanono,2,NG2035
+2020_Jun-Aug,Kano,Sumaila,2,NG2036
+2020_Jun-Aug,Kano,Takai,2,NG2037
+2020_Jun-Aug,Kano,Tarauni,2,NG2038
+2020_Jun-Aug,Kano,Tofa,2,NG2039
+2020_Jun-Aug,Kano,Tsanyawa,2,NG2040
+2020_Jun-Aug,Kano,Tudun Wada,2,NG2041
+2020_Jun-Aug,Kano,Ungogo,2,NG2042
+2020_Jun-Aug,Kano,Warawa,2,NG2043
+2020_Jun-Aug,Kano,Wudil,2,NG2044
+2020_Jun-Aug,Zamfara,Anka,2,NG3701
+2020_Jun-Aug,Zamfara,Bakura,2,NG3702
+2020_Jun-Aug,Zamfara,Bukkuyum,2,NG3704
+2020_Jun-Aug,Zamfara,Bungudu,2,NG3705
+2020_Jun-Aug,Zamfara,Gummi,2,NG3706
+2020_Jun-Aug,Zamfara,Gusau,2,NG3707
+2020_Jun-Aug,Zamfara,Maradun,2,NG3709
+2020_Jun-Aug,Zamfara,Maru,2,NG3710
+2020_Jun-Aug,Zamfara,Talata Mafara,2,NG3712
+2020_Jun-Aug,Zamfara,Tsafe,2,NG3713
+2021_Jan-May,Katsina,Daura,2,NG2110
+2021_Jan-May,Katsina,Funtua,2,NG2114
+2021_Jan-May,Katsina,Katsina,2,NG2121
+2021_Jun-Aug,Jigawa,Auyo,2,NG1801
+2021_Jun-Aug,Jigawa,Babura,2,NG1802
+2021_Jun-Aug,Jigawa,Biriniwa,2,NG1803
+2021_Jun-Aug,Jigawa,Birni Kudu,2,NG1804
+2021_Jun-Aug,Jigawa,Buji,2,NG1805
+2021_Jun-Aug,Jigawa,Dutse,2,NG1806
+2021_Jun-Aug,Jigawa,Gagarawa,2,NG1807
+2021_Jun-Aug,Jigawa,Garki,2,NG1808
+2021_Jun-Aug,Jigawa,Gumel,2,NG1809
+2021_Jun-Aug,Jigawa,Guri,2,NG1810
+2021_Jun-Aug,Jigawa,Gwaram,2,NG1811
+2021_Jun-Aug,Jigawa,Gwiwa,2,NG1812
+2021_Jun-Aug,Jigawa,Hadejia,2,NG1813
+2021_Jun-Aug,Jigawa,Jahun,2,NG1814
+2021_Jun-Aug,Jigawa,Kafin Hausa,2,NG1815
+2021_Jun-Aug,Jigawa,Kaugama,2,NG1816
+2021_Jun-Aug,Jigawa,Kazaure,2,NG1817
+2021_Jun-Aug,Jigawa,Kiri Kasamma,2,NG1818
+2021_Jun-Aug,Jigawa,Kiyawa,2,NG1819
+2021_Jun-Aug,Jigawa,Maigatari,2,NG1820
+2021_Jun-Aug,Jigawa,Malam Madori,2,NG1821
+2021_Jun-Aug,Jigawa,Miga,2,NG1822
+2021_Jun-Aug,Jigawa,Ringim,2,NG1823
+2021_Jun-Aug,Jigawa,Roni,2,NG1824
+2021_Jun-Aug,Jigawa,Sule-Tankarkar,2,NG1825
+2021_Jun-Aug,Jigawa,Taura,2,NG1826
+2021_Jun-Aug,Jigawa,Yankwashi,2,NG1827
+2021_Jun-Aug,Kaduna,Birnin-Gwari,2,NG1901
+2021_Jun-Aug,Kaduna,Chikun,2,NG1902
+2021_Jun-Aug,Kaduna,Giwa,2,NG1903
+2021_Jun-Aug,Kaduna,Igabi,2,NG1904
+2021_Jun-Aug,Kaduna,Ikara,2,NG1905
+2021_Jun-Aug,Kaduna,Jaba,2,NG1906
+2021_Jun-Aug,Kaduna,Jema'a,2,NG1907
+2021_Jun-Aug,Kaduna,Kachia,2,NG1908
+2021_Jun-Aug,Kaduna,Kaduna North,2,NG1909
+2021_Jun-Aug,Kaduna,Kaduna South,2,NG1910
+2021_Jun-Aug,Kaduna,Kagarko,2,NG1911
+2021_Jun-Aug,Kaduna,Kajuru,2,NG1912
+2021_Jun-Aug,Kaduna,Kaura,2,NG1913
+2021_Jun-Aug,Kaduna,Kauru,2,NG1914
+2021_Jun-Aug,Kaduna,Kubau,2,NG1915
+2021_Jun-Aug,Kaduna,Kudan,2,NG1916
+2021_Jun-Aug,Kaduna,Lere,2,NG1917
+2021_Jun-Aug,Kaduna,Markafi,2,NG1918
+2021_Jun-Aug,Kaduna,Sabon-Gari,2,NG1919
+2021_Jun-Aug,Kaduna,Sanga,2,NG1920
+2021_Jun-Aug,Kaduna,Soba,2,NG1921
+2021_Jun-Aug,Kaduna,Zango-Kataf,2,NG1922
+2021_Jun-Aug,Kaduna,Zaria,2,NG1923
+2021_Jun-Aug,Kano,Ajingi,2,NG2001
+2021_Jun-Aug,Kano,Albasu,2,NG2002
+2021_Jun-Aug,Kano,Bagwai,2,NG2003
+2021_Jun-Aug,Kano,Bebeji,2,NG2004
+2021_Jun-Aug,Kano,Bichi,2,NG2005
+2021_Jun-Aug,Kano,Bunkure,2,NG2006
+2021_Jun-Aug,Kano,Dala,2,NG2007
+2021_Jun-Aug,Kano,Dambatta,2,NG2008
+2021_Jun-Aug,Kano,Dawakin Kudu,2,NG2009
+2021_Jun-Aug,Kano,Dawakin Tofa,2,NG2010
+2021_Jun-Aug,Kano,Doguwa,2,NG2011
+2021_Jun-Aug,Kano,Fagge,2,NG2012
+2021_Jun-Aug,Kano,Gabasawa,2,NG2013
+2021_Jun-Aug,Kano,Garko,2,NG2014
+2021_Jun-Aug,Kano,Garum Mallam,2,NG2015
+2021_Jun-Aug,Kano,Gaya,2,NG2016
+2021_Jun-Aug,Kano,Gezawa,2,NG2017
+2021_Jun-Aug,Kano,Gwale,2,NG2018
+2021_Jun-Aug,Kano,Gwarzo,2,NG2019
+2021_Jun-Aug,Kano,Kabo,2,NG2020
+2021_Jun-Aug,Kano,Kano Municipal,2,NG2021
+2021_Jun-Aug,Kano,Karaye,2,NG2022
+2021_Jun-Aug,Kano,Kibiya,2,NG2023
+2021_Jun-Aug,Kano,Kiru,2,NG2024
+2021_Jun-Aug,Kano,Kumbotso,2,NG2025
+2021_Jun-Aug,Kano,Kunchi,2,NG2026
+2021_Jun-Aug,Kano,Kura,2,NG2027
+2021_Jun-Aug,Kano,Madobi,2,NG2028
+2021_Jun-Aug,Kano,Makoda,2,NG2029
+2021_Jun-Aug,Kano,Minjibir,2,NG2030
+2021_Jun-Aug,Kano,Nasarawa,2,NG2031
+2021_Jun-Aug,Kano,Rano,2,NG2032
+2021_Jun-Aug,Kano,Rimin Gado,2,NG2033
+2021_Jun-Aug,Kano,Rogo,2,NG2034
+2021_Jun-Aug,Kano,Shanono,2,NG2035
+2021_Jun-Aug,Kano,Sumaila,2,NG2036
+2021_Jun-Aug,Kano,Takai,2,NG2037
+2021_Jun-Aug,Kano,Tarauni,2,NG2038
+2021_Jun-Aug,Kano,Tofa,2,NG2039
+2021_Jun-Aug,Kano,Tsanyawa,2,NG2040
+2021_Jun-Aug,Kano,Tudun Wada,2,NG2041
+2021_Jun-Aug,Kano,Ungogo,2,NG2042
+2021_Jun-Aug,Kano,Warawa,2,NG2043
+2021_Jun-Aug,Kano,Wudil,2,NG2044
+2021_Jun-Aug,Katsina,Bakori,2,NG2101
+2021_Jun-Aug,Katsina,Batagarawa,2,NG2102
+2021_Jun-Aug,Katsina,Batsari,2,NG2103
+2021_Jun-Aug,Katsina,Baure,2,NG2104
+2021_Jun-Aug,Katsina,Bindawa,2,NG2105
+2021_Jun-Aug,Katsina,Charanchi,2,NG2106
+2021_Jun-Aug,Katsina,Dan Musa,2,NG2107
+2021_Jun-Aug,Katsina,Dandume,2,NG2108
+2021_Jun-Aug,Katsina,Danja,2,NG2109
+2021_Jun-Aug,Katsina,Dutsi,2,NG2111
+2021_Jun-Aug,Katsina,Dutsin-Ma,2,NG2112
+2021_Jun-Aug,Katsina,Faskari,2,NG2113
+2021_Jun-Aug,Katsina,Ingawa,2,NG2115
+2021_Jun-Aug,Katsina,Jibia,2,NG2116
+2021_Jun-Aug,Katsina,Kafur,2,NG2117
+2021_Jun-Aug,Katsina,Kaita,2,NG2118
+2021_Jun-Aug,Katsina,Kankara,2,NG2119
+2021_Jun-Aug,Katsina,Kankia,2,NG2120
+2021_Jun-Aug,Katsina,Kurfi,2,NG2122
+2021_Jun-Aug,Katsina,Kusada,2,NG2123
+2021_Jun-Aug,Katsina,Mai'adua,2,NG2124
+2021_Jun-Aug,Katsina,Malumfashi,2,NG2125
+2021_Jun-Aug,Katsina,Mani,2,NG2126
+2021_Jun-Aug,Katsina,Mashi,2,NG2127
+2021_Jun-Aug,Katsina,Matazu,2,NG2128
+2021_Jun-Aug,Katsina,Musawa,2,NG2129
+2021_Jun-Aug,Katsina,Rimi,2,NG2130
+2021_Jun-Aug,Katsina,Sabuwa,2,NG2131
+2021_Jun-Aug,Katsina,Safana,2,NG2132
+2021_Jun-Aug,Katsina,Sandamu,2,NG2133
+2021_Jun-Aug,Katsina,Zango,2,NG2134
+2021_Jun-Aug,Kebbi,Aleiro,2,NG2201
+2021_Jun-Aug,Kebbi,Arewa-Dandi,2,NG2202
+2021_Jun-Aug,Kebbi,Argungu,2,NG2203
+2021_Jun-Aug,Kebbi,Augie,2,NG2204
+2021_Jun-Aug,Kebbi,Bagudo,2,NG2205
+2021_Jun-Aug,Kebbi,Birnin Kebbi,2,NG2206
+2021_Jun-Aug,Kebbi,Bunza,2,NG2207
+2021_Jun-Aug,Kebbi,Dandi,2,NG2208
+2021_Jun-Aug,Kebbi,Fakai,2,NG2209
+2021_Jun-Aug,Kebbi,Gwandu,2,NG2210
+2021_Jun-Aug,Kebbi,Jega,2,NG2211
+2021_Jun-Aug,Kebbi,Kalgo,2,NG2212
+2021_Jun-Aug,Kebbi,Koko/Besse,2,NG2213
+2021_Jun-Aug,Kebbi,Maiyama,2,NG2214
+2021_Jun-Aug,Kebbi,Ngaski,2,NG2215
+2021_Jun-Aug,Kebbi,Sakaba,2,NG2216
+2021_Jun-Aug,Kebbi,Shanga,2,NG2217
+2021_Jun-Aug,Kebbi,Suru,2,NG2218
+2021_Jun-Aug,Kebbi,Wasagu/Danko,2,NG2219
+2021_Jun-Aug,Kebbi,Yauri,2,NG2220
+2021_Jun-Aug,Kebbi,Zuru,2,NG2221
+2021_Jun-Aug,Sokoto,Binji,2,NG3401
+2021_Jun-Aug,Sokoto,Bodinga,2,NG3402
+2021_Jun-Aug,Sokoto,Dange-Shuni,2,NG3403
+2021_Jun-Aug,Sokoto,Gada,2,NG3404
+2021_Jun-Aug,Sokoto,Goronyo,2,NG3406
+2021_Jun-Aug,Sokoto,Gudu,2,NG3407
+2021_Jun-Aug,Sokoto,Gwadabawa,2,NG3405
+2021_Jun-Aug,Sokoto,Illela,2,NG3408
+2021_Jun-Aug,Sokoto,Isa,2,NG3409
+2021_Jun-Aug,Sokoto,Kebbe,2,NG3410
+2021_Jun-Aug,Sokoto,Kware,2,NG3411
+2021_Jun-Aug,Sokoto,Rabah,2,NG3412
+2021_Jun-Aug,Sokoto,Sabon Birni,2,NG3413
+2021_Jun-Aug,Sokoto,Shagari,2,NG3414
+2021_Jun-Aug,Sokoto,Silame,2,NG3415
+2021_Jun-Aug,Sokoto,Sokoto North,2,NG3416
+2021_Jun-Aug,Sokoto,Sokoto South,2,NG3417
+2021_Jun-Aug,Sokoto,Tambuwal,2,NG3418
+2021_Jun-Aug,Sokoto,Tangaza,2,NG3419
+2021_Jun-Aug,Sokoto,Tureta,2,NG3420
+2021_Jun-Aug,Sokoto,Wamako,2,NG3421
+2021_Jun-Aug,Sokoto,Wurno,2,NG3422
+2021_Jun-Aug,Sokoto,Yabo,2,NG3423
+2021_Jun-Aug,Zamfara,Anka,2,NG3701
+2021_Jun-Aug,Zamfara,Bakura,2,NG3702
+2021_Jun-Aug,Zamfara,Birnin Magaji,2,NG3703
+2021_Jun-Aug,Zamfara,Bukkuyum,2,NG3704
+2021_Jun-Aug,Zamfara,Bungudu,2,NG3705
+2021_Jun-Aug,Zamfara,Gummi,2,NG3706
+2021_Jun-Aug,Zamfara,Gusau,2,NG3707
+2021_Jun-Aug,Zamfara,Kaura Namoda,2,NG3708
+2021_Jun-Aug,Zamfara,Maradun,2,NG3709
+2021_Jun-Aug,Zamfara,Maru,2,NG3710
+2021_Jun-Aug,Zamfara,Shinkafi,2,NG3711
+2021_Jun-Aug,Zamfara,Talata Mafara,2,NG3712
+2021_Jun-Aug,Zamfara,Tsafe,2,NG3713
+2021_Jun-Aug,Zamfara,Zurmi,2,NG3714
+2022_Jun-Aug,Jigawa,Auyo,2,NG1801
+2022_Jun-Aug,Jigawa,Babura,2,NG1802
+2022_Jun-Aug,Jigawa,Biriniwa,2,NG1803
+2022_Jun-Aug,Jigawa,Birni Kudu,2,NG1804
+2022_Jun-Aug,Jigawa,Buji,2,NG1805
+2022_Jun-Aug,Jigawa,Dutse,2,NG1806
+2022_Jun-Aug,Jigawa,Gagarawa,2,NG1807
+2022_Jun-Aug,Jigawa,Garki,2,NG1808
+2022_Jun-Aug,Jigawa,Gumel,2,NG1809
+2022_Jun-Aug,Jigawa,Guri,2,NG1810
+2022_Jun-Aug,Jigawa,Gwaram,2,NG1811
+2022_Jun-Aug,Jigawa,Gwiwa,2,NG1812
+2022_Jun-Aug,Jigawa,Hadejia,2,NG1813
+2022_Jun-Aug,Jigawa,Jahun,2,NG1814
+2022_Jun-Aug,Jigawa,Kafin Hausa,2,NG1815
+2022_Jun-Aug,Jigawa,Kaugama,2,NG1816
+2022_Jun-Aug,Jigawa,Kazaure,2,NG1817
+2022_Jun-Aug,Jigawa,Kiri Kasamma,2,NG1818
+2022_Jun-Aug,Jigawa,Kiyawa,2,NG1819
+2022_Jun-Aug,Jigawa,Maigatari,2,NG1820
+2022_Jun-Aug,Jigawa,Malam Madori,2,NG1821
+2022_Jun-Aug,Jigawa,Miga,2,NG1822
+2022_Jun-Aug,Jigawa,Ringim,2,NG1823
+2022_Jun-Aug,Jigawa,Roni,2,NG1824
+2022_Jun-Aug,Jigawa,Sule-Tankarkar,2,NG1825
+2022_Jun-Aug,Jigawa,Taura,2,NG1826
+2022_Jun-Aug,Jigawa,Yankwashi,2,NG1827
+2022_Jun-Aug,Kaduna,Birnin-Gwari,2,NG1901
+2022_Jun-Aug,Kaduna,Chikun,2,NG1902
+2022_Jun-Aug,Kaduna,Giwa,2,NG1903
+2022_Jun-Aug,Kaduna,Igabi,2,NG1904
+2022_Jun-Aug,Kaduna,Ikara,2,NG1905
+2022_Jun-Aug,Kaduna,Jaba,2,NG1906
+2022_Jun-Aug,Kaduna,Jema'a,2,NG1907
+2022_Jun-Aug,Kaduna,Kachia,2,NG1908
+2022_Jun-Aug,Kaduna,Kaduna North,2,NG1909
+2022_Jun-Aug,Kaduna,Kaduna South,2,NG1910
+2022_Jun-Aug,Kaduna,Kagarko,2,NG1911
+2022_Jun-Aug,Kaduna,Kajuru,2,NG1912
+2022_Jun-Aug,Kaduna,Kaura,2,NG1913
+2022_Jun-Aug,Kaduna,Kauru,2,NG1914
+2022_Jun-Aug,Kaduna,Kubau,2,NG1915
+2022_Jun-Aug,Kaduna,Kudan,2,NG1916
+2022_Jun-Aug,Kaduna,Lere,2,NG1917
+2022_Jun-Aug,Kaduna,Markafi,2,NG1918
+2022_Jun-Aug,Kaduna,Sabon-Gari,2,NG1919
+2022_Jun-Aug,Kaduna,Sanga,2,NG1920
+2022_Jun-Aug,Kaduna,Soba,2,NG1921
+2022_Jun-Aug,Kaduna,Zango-Kataf,2,NG1922
+2022_Jun-Aug,Kaduna,Zaria,2,NG1923
+2022_Jun-Aug,Kano,Makoda,2,NG2029
+2022_Jun-Aug,Kano,Nasarawa,2,NG2031
+2022_Jun-Aug,Kano,Takai,2,NG2037
+2022_Jun-Aug,Katsina,Bakori,2,NG2101
+2022_Jun-Aug,Katsina,Batagarawa,2,NG2102
+2022_Jun-Aug,Katsina,Batsari,2,NG2103
+2022_Jun-Aug,Katsina,Baure,2,NG2104
+2022_Jun-Aug,Katsina,Bindawa,2,NG2105
+2022_Jun-Aug,Katsina,Dan Musa,2,NG2107
+2022_Jun-Aug,Katsina,Dandume,2,NG2108
+2022_Jun-Aug,Katsina,Danja,2,NG2109
+2022_Jun-Aug,Katsina,Daura,2,NG2110
+2022_Jun-Aug,Katsina,Dutsi,2,NG2111
+2022_Jun-Aug,Katsina,Dutsin-Ma,2,NG2112
+2022_Jun-Aug,Katsina,Faskari,2,NG2113
+2022_Jun-Aug,Katsina,Funtua,2,NG2114
+2022_Jun-Aug,Katsina,Ingawa,2,NG2115
+2022_Jun-Aug,Katsina,Jibia,2,NG2116
+2022_Jun-Aug,Katsina,Kafur,2,NG2117
+2022_Jun-Aug,Katsina,Kaita,2,NG2118
+2022_Jun-Aug,Katsina,Kankara,2,NG2119
+2022_Jun-Aug,Katsina,Kankia,2,NG2120
+2022_Jun-Aug,Katsina,Katsina,2,NG2121
+2022_Jun-Aug,Katsina,Kurfi,2,NG2122
+2022_Jun-Aug,Katsina,Kusada,2,NG2123
+2022_Jun-Aug,Katsina,Mai'adua,2,NG2124
+2022_Jun-Aug,Katsina,Malumfashi,2,NG2125
+2022_Jun-Aug,Katsina,Mani,2,NG2126
+2022_Jun-Aug,Katsina,Mashi,2,NG2127
+2022_Jun-Aug,Katsina,Matazu,2,NG2128
+2022_Jun-Aug,Katsina,Musawa,2,NG2129
+2022_Jun-Aug,Katsina,Rimi,2,NG2130
+2022_Jun-Aug,Katsina,Sabuwa,2,NG2131
+2022_Jun-Aug,Katsina,Safana,2,NG2132
+2022_Jun-Aug,Katsina,Sandamu,2,NG2133
+2022_Jun-Aug,Katsina,Zango,2,NG2134
+2022_Jun-Aug,Kebbi,Aleiro,2,NG2201
+2022_Jun-Aug,Kebbi,Arewa-Dandi,2,NG2202
+2022_Jun-Aug,Kebbi,Argungu,2,NG2203
+2022_Jun-Aug,Kebbi,Augie,2,NG2204
+2022_Jun-Aug,Kebbi,Bagudo,2,NG2205
+2022_Jun-Aug,Kebbi,Birnin Kebbi,2,NG2206
+2022_Jun-Aug,Kebbi,Bunza,2,NG2207
+2022_Jun-Aug,Kebbi,Dandi,2,NG2208
+2022_Jun-Aug,Kebbi,Fakai,2,NG2209
+2022_Jun-Aug,Kebbi,Gwandu,2,NG2210
+2022_Jun-Aug,Kebbi,Jega,2,NG2211
+2022_Jun-Aug,Kebbi,Kalgo,2,NG2212
+2022_Jun-Aug,Kebbi,Koko/Besse,2,NG2213
+2022_Jun-Aug,Kebbi,Maiyama,2,NG2214
+2022_Jun-Aug,Kebbi,Ngaski,2,NG2215
+2022_Jun-Aug,Kebbi,Sakaba,2,NG2216
+2022_Jun-Aug,Kebbi,Shanga,2,NG2217
+2022_Jun-Aug,Kebbi,Suru,2,NG2218
+2022_Jun-Aug,Kebbi,Wasagu/Danko,2,NG2219
+2022_Jun-Aug,Kebbi,Yauri,2,NG2220
+2022_Jun-Aug,Kebbi,Zuru,2,NG2221
+2022_Jun-Aug,Sokoto,Binji,2,NG3401
+2022_Jun-Aug,Sokoto,Bodinga,2,NG3402
+2022_Jun-Aug,Sokoto,Dange-Shuni,2,NG3403
+2022_Jun-Aug,Sokoto,Gada,2,NG3404
+2022_Jun-Aug,Sokoto,Goronyo,2,NG3406
+2022_Jun-Aug,Sokoto,Gudu,2,NG3407
+2022_Jun-Aug,Sokoto,Gwadabawa,2,NG3405
+2022_Jun-Aug,Sokoto,Illela,2,NG3408
+2022_Jun-Aug,Sokoto,Isa,2,NG3409
+2022_Jun-Aug,Sokoto,Kebbe,2,NG3410
+2022_Jun-Aug,Sokoto,Kware,2,NG3411
+2022_Jun-Aug,Sokoto,Rabah,2,NG3412
+2022_Jun-Aug,Sokoto,Sabon Birni,2,NG3413
+2022_Jun-Aug,Sokoto,Shagari,2,NG3414
+2022_Jun-Aug,Sokoto,Silame,2,NG3415
+2022_Jun-Aug,Sokoto,Sokoto North,2,NG3416
+2022_Jun-Aug,Sokoto,Sokoto South,2,NG3417
+2022_Jun-Aug,Sokoto,Tambuwal,2,NG3418
+2022_Jun-Aug,Sokoto,Tangaza,2,NG3419
+2022_Jun-Aug,Sokoto,Tureta,2,NG3420
+2022_Jun-Aug,Sokoto,Wamako,2,NG3421
+2022_Jun-Aug,Sokoto,Wurno,2,NG3422
+2022_Jun-Aug,Sokoto,Yabo,2,NG3423
+2022_Jun-Aug,Zamfara,Anka,2,NG3701
+2022_Jun-Aug,Zamfara,Zurmi,2,NG3714
+2023_Jun-Aug,Jigawa,Auyo,2,NG1801
+2023_Jun-Aug,Jigawa,Babura,2,NG1802
+2023_Jun-Aug,Jigawa,Biriniwa,2,NG1803
+2023_Jun-Aug,Jigawa,Birni Kudu,2,NG1804
+2023_Jun-Aug,Jigawa,Buji,2,NG1805
+2023_Jun-Aug,Jigawa,Dutse,2,NG1806
+2023_Jun-Aug,Jigawa,Gagarawa,2,NG1807
+2023_Jun-Aug,Jigawa,Garki,2,NG1808
+2023_Jun-Aug,Jigawa,Gumel,2,NG1809
+2023_Jun-Aug,Jigawa,Guri,2,NG1810
+2023_Jun-Aug,Jigawa,Gwaram,2,NG1811
+2023_Jun-Aug,Jigawa,Gwiwa,2,NG1812
+2023_Jun-Aug,Jigawa,Hadejia,2,NG1813
+2023_Jun-Aug,Jigawa,Jahun,2,NG1814
+2023_Jun-Aug,Jigawa,Kafin Hausa,2,NG1815
+2023_Jun-Aug,Jigawa,Kaugama,2,NG1816
+2023_Jun-Aug,Jigawa,Kazaure,2,NG1817
+2023_Jun-Aug,Jigawa,Kiri Kasamma,2,NG1818
+2023_Jun-Aug,Jigawa,Kiyawa,2,NG1819
+2023_Jun-Aug,Jigawa,Maigatari,2,NG1820
+2023_Jun-Aug,Jigawa,Malam Madori,2,NG1821
+2023_Jun-Aug,Jigawa,Miga,2,NG1822
+2023_Jun-Aug,Jigawa,Ringim,2,NG1823
+2023_Jun-Aug,Jigawa,Roni,2,NG1824
+2023_Jun-Aug,Jigawa,Sule-Tankarkar,2,NG1825
+2023_Jun-Aug,Jigawa,Taura,2,NG1826
+2023_Jun-Aug,Jigawa,Yankwashi,2,NG1827
+2023_Jun-Aug,Kaduna,Birnin-Gwari,2,NG1901
+2023_Jun-Aug,Kaduna,Chikun,2,NG1902
+2023_Jun-Aug,Kaduna,Giwa,2,NG1903
+2023_Jun-Aug,Kaduna,Igabi,2,NG1904
+2023_Jun-Aug,Kaduna,Ikara,2,NG1905
+2023_Jun-Aug,Kaduna,Jaba,2,NG1906
+2023_Jun-Aug,Kaduna,Kachia,2,NG1908
+2023_Jun-Aug,Kaduna,Kaduna North,2,NG1909
+2023_Jun-Aug,Kaduna,Kaduna South,2,NG1910
+2023_Jun-Aug,Kaduna,Kagarko,2,NG1911
+2023_Jun-Aug,Kaduna,Kajuru,2,NG1912
+2023_Jun-Aug,Kaduna,Kaura,2,NG1913
+2023_Jun-Aug,Kaduna,Kauru,2,NG1914
+2023_Jun-Aug,Kaduna,Kubau,2,NG1915
+2023_Jun-Aug,Kaduna,Kudan,2,NG1916
+2023_Jun-Aug,Kaduna,Lere,2,NG1917
+2023_Jun-Aug,Kaduna,Markafi,2,NG1918
+2023_Jun-Aug,Kaduna,Sabon-Gari,2,NG1919
+2023_Jun-Aug,Kaduna,Sanga,2,NG1920
+2023_Jun-Aug,Kaduna,Soba,2,NG1921
+2023_Jun-Aug,Kaduna,Zango-Kataf,2,NG1922
+2023_Jun-Aug,Kaduna,Zaria,2,NG1923
+2023_Jun-Aug,Kano,Ajingi,2,NG2001
+2023_Jun-Aug,Kano,Albasu,2,NG2002
+2023_Jun-Aug,Kano,Bagwai,2,NG2003
+2023_Jun-Aug,Kano,Bebeji,2,NG2004
+2023_Jun-Aug,Kano,Bichi,2,NG2005
+2023_Jun-Aug,Kano,Bunkure,2,NG2006
+2023_Jun-Aug,Kano,Dala,2,NG2007
+2023_Jun-Aug,Kano,Dambatta,2,NG2008
+2023_Jun-Aug,Kano,Dawakin Kudu,2,NG2009
+2023_Jun-Aug,Kano,Dawakin Tofa,2,NG2010
+2023_Jun-Aug,Kano,Doguwa,2,NG2011
+2023_Jun-Aug,Kano,Fagge,2,NG2012
+2023_Jun-Aug,Kano,Gabasawa,2,NG2013
+2023_Jun-Aug,Kano,Garko,2,NG2014
+2023_Jun-Aug,Kano,Garum Mallam,2,NG2015
+2023_Jun-Aug,Kano,Gaya,2,NG2016
+2023_Jun-Aug,Kano,Gezawa,2,NG2017
+2023_Jun-Aug,Kano,Gwale,2,NG2018
+2023_Jun-Aug,Kano,Gwarzo,2,NG2019
+2023_Jun-Aug,Kano,Kabo,2,NG2020
+2023_Jun-Aug,Kano,Kano Municipal,2,NG2021
+2023_Jun-Aug,Kano,Karaye,2,NG2022
+2023_Jun-Aug,Kano,Kibiya,2,NG2023
+2023_Jun-Aug,Kano,Kiru,2,NG2024
+2023_Jun-Aug,Kano,Kumbotso,2,NG2025
+2023_Jun-Aug,Kano,Kunchi,2,NG2026
+2023_Jun-Aug,Kano,Kura,2,NG2027
+2023_Jun-Aug,Kano,Madobi,2,NG2028
+2023_Jun-Aug,Kano,Makoda,2,NG2029
+2023_Jun-Aug,Kano,Minjibir,2,NG2030
+2023_Jun-Aug,Kano,Nasarawa,2,NG2031
+2023_Jun-Aug,Kano,Rano,2,NG2032
+2023_Jun-Aug,Kano,Rimin Gado,2,NG2033
+2023_Jun-Aug,Kano,Rogo,2,NG2034
+2023_Jun-Aug,Kano,Shanono,2,NG2035
+2023_Jun-Aug,Kano,Sumaila,2,NG2036
+2023_Jun-Aug,Kano,Takai,2,NG2037
+2023_Jun-Aug,Kano,Tarauni,2,NG2038
+2023_Jun-Aug,Kano,Tofa,2,NG2039
+2023_Jun-Aug,Kano,Tsanyawa,2,NG2040
+2023_Jun-Aug,Kano,Tudun Wada,2,NG2041
+2023_Jun-Aug,Kano,Ungogo,2,NG2042
+2023_Jun-Aug,Kano,Warawa,2,NG2043
+2023_Jun-Aug,Kano,Wudil,2,NG2044
+2023_Jun-Aug,Katsina,Bakori,2,NG2101
+2023_Jun-Aug,Katsina,Batagarawa,2,NG2102
+2023_Jun-Aug,Katsina,Batsari,2,NG2103
+2023_Jun-Aug,Katsina,Baure,2,NG2104
+2023_Jun-Aug,Katsina,Bindawa,2,NG2105
+2023_Jun-Aug,Katsina,Charanchi,2,NG2106
+2023_Jun-Aug,Katsina,Dan Musa,2,NG2107
+2023_Jun-Aug,Katsina,Dandume,2,NG2108
+2023_Jun-Aug,Katsina,Danja,2,NG2109
+2023_Jun-Aug,Katsina,Daura,2,NG2110
+2023_Jun-Aug,Katsina,Dutsi,2,NG2111
+2023_Jun-Aug,Katsina,Dutsin-Ma,2,NG2112
+2023_Jun-Aug,Katsina,Faskari,2,NG2113
+2023_Jun-Aug,Katsina,Funtua,2,NG2114
+2023_Jun-Aug,Katsina,Ingawa,2,NG2115
+2023_Jun-Aug,Katsina,Jibia,2,NG2116
+2023_Jun-Aug,Katsina,Kafur,2,NG2117
+2023_Jun-Aug,Katsina,Kaita,2,NG2118
+2023_Jun-Aug,Katsina,Kankara,2,NG2119
+2023_Jun-Aug,Katsina,Kankia,2,NG2120
+2023_Jun-Aug,Katsina,Katsina,2,NG2121
+2023_Jun-Aug,Katsina,Kurfi,2,NG2122
+2023_Jun-Aug,Katsina,Kusada,2,NG2123
+2023_Jun-Aug,Katsina,Malumfashi,2,NG2125
+2023_Jun-Aug,Katsina,Mani,2,NG2126
+2023_Jun-Aug,Katsina,Mashi,2,NG2127
+2023_Jun-Aug,Katsina,Matazu,2,NG2128
+2023_Jun-Aug,Katsina,Musawa,2,NG2129
+2023_Jun-Aug,Katsina,Rimi,2,NG2130
+2023_Jun-Aug,Katsina,Sabuwa,2,NG2131
+2023_Jun-Aug,Katsina,Safana,2,NG2132
+2023_Jun-Aug,Katsina,Sandamu,2,NG2133
+2023_Jun-Aug,Katsina,Zango,2,NG2134
+2023_Jun-Aug,Kebbi,Aleiro,2,NG2201
+2023_Jun-Aug,Kebbi,Arewa-Dandi,2,NG2202
+2023_Jun-Aug,Kebbi,Argungu,2,NG2203
+2023_Jun-Aug,Kebbi,Augie,2,NG2204
+2023_Jun-Aug,Kebbi,Bagudo,2,NG2205
+2023_Jun-Aug,Kebbi,Birnin Kebbi,2,NG2206
+2023_Jun-Aug,Kebbi,Bunza,2,NG2207
+2023_Jun-Aug,Kebbi,Dandi,2,NG2208
+2023_Jun-Aug,Kebbi,Fakai,2,NG2209
+2023_Jun-Aug,Kebbi,Gwandu,2,NG2210
+2023_Jun-Aug,Kebbi,Jega,2,NG2211
+2023_Jun-Aug,Kebbi,Kalgo,2,NG2212
+2023_Jun-Aug,Kebbi,Koko/Besse,2,NG2213
+2023_Jun-Aug,Kebbi,Maiyama,2,NG2214
+2023_Jun-Aug,Kebbi,Ngaski,2,NG2215
+2023_Jun-Aug,Kebbi,Sakaba,2,NG2216
+2023_Jun-Aug,Kebbi,Shanga,2,NG2217
+2023_Jun-Aug,Kebbi,Suru,2,NG2218
+2023_Jun-Aug,Kebbi,Wasagu/Danko,2,NG2219
+2023_Jun-Aug,Kebbi,Yauri,2,NG2220
+2023_Jun-Aug,Kebbi,Zuru,2,NG2221
+2023_Jun-Aug,Sokoto,Binji,2,NG3401
+2023_Jun-Aug,Sokoto,Bodinga,2,NG3402
+2023_Jun-Aug,Sokoto,Dange-Shuni,2,NG3403
+2023_Jun-Aug,Sokoto,Gada,2,NG3404
+2023_Jun-Aug,Sokoto,Goronyo,2,NG3406
+2023_Jun-Aug,Sokoto,Gudu,2,NG3407
+2023_Jun-Aug,Sokoto,Gwadabawa,2,NG3405
+2023_Jun-Aug,Sokoto,Illela,2,NG3408
+2023_Jun-Aug,Sokoto,Isa,2,NG3409
+2023_Jun-Aug,Sokoto,Kebbe,2,NG3410
+2023_Jun-Aug,Sokoto,Kware,2,NG3411
+2023_Jun-Aug,Sokoto,Rabah,2,NG3412
+2023_Jun-Aug,Sokoto,Sabon Birni,2,NG3413
+2023_Jun-Aug,Sokoto,Shagari,2,NG3414
+2023_Jun-Aug,Sokoto,Silame,2,NG3415
+2023_Jun-Aug,Sokoto,Sokoto North,2,NG3416
+2023_Jun-Aug,Sokoto,Sokoto South,2,NG3417
+2023_Jun-Aug,Sokoto,Tambuwal,2,NG3418
+2023_Jun-Aug,Sokoto,Tangaza,2,NG3419
+2023_Jun-Aug,Sokoto,Tureta,2,NG3420
+2023_Jun-Aug,Sokoto,Wamako,2,NG3421
+2023_Jun-Aug,Sokoto,Wurno,2,NG3422
+2023_Jun-Aug,Sokoto,Yabo,2,NG3423
+2023_Jun-Aug,Zamfara,Anka,2,NG3701
+2023_Jun-Aug,Zamfara,Bakura,2,NG3702
+2023_Jun-Aug,Zamfara,Birnin Magaji,2,NG3703
+2023_Jun-Aug,Zamfara,Bukkuyum,2,NG3704
+2023_Jun-Aug,Zamfara,Bungudu,2,NG3705
+2023_Jun-Aug,Zamfara,Gummi,2,NG3706
+2023_Jun-Aug,Zamfara,Gusau,2,NG3707
+2023_Jun-Aug,Zamfara,Kaura Namoda,2,NG3708
+2023_Jun-Aug,Zamfara,Maradun,2,NG3709
+2023_Jun-Aug,Zamfara,Maru,2,NG3710
+2023_Jun-Aug,Zamfara,Shinkafi,2,NG3711
+2023_Jun-Aug,Zamfara,Talata Mafara,2,NG3712
+2023_Jun-Aug,Zamfara,Tsafe,2,NG3713
+2023_Jun-Aug,Zamfara,Zurmi,2,NG3714
+2024_Jun-Aug,Jigawa,Auyo,2,NG1801
+2024_Jun-Aug,Jigawa,Babura,2,NG1802
+2024_Jun-Aug,Jigawa,Biriniwa,2,NG1803
+2024_Jun-Aug,Jigawa,Birni Kudu,2,NG1804
+2024_Jun-Aug,Jigawa,Buji,2,NG1805
+2024_Jun-Aug,Jigawa,Dutse,2,NG1806
+2024_Jun-Aug,Jigawa,Gagarawa,2,NG1807
+2024_Jun-Aug,Jigawa,Garki,2,NG1808
+2024_Jun-Aug,Jigawa,Gumel,2,NG1809
+2024_Jun-Aug,Jigawa,Guri,2,NG1810
+2024_Jun-Aug,Jigawa,Gwaram,2,NG1811
+2024_Jun-Aug,Jigawa,Gwiwa,2,NG1812
+2024_Jun-Aug,Jigawa,Hadejia,2,NG1813
+2024_Jun-Aug,Jigawa,Jahun,2,NG1814
+2024_Jun-Aug,Jigawa,Kafin Hausa,2,NG1815
+2024_Jun-Aug,Jigawa,Kaugama,2,NG1816
+2024_Jun-Aug,Jigawa,Kazaure,2,NG1817
+2024_Jun-Aug,Jigawa,Kiri Kasamma,2,NG1818
+2024_Jun-Aug,Jigawa,Kiyawa,2,NG1819
+2024_Jun-Aug,Jigawa,Maigatari,2,NG1820
+2024_Jun-Aug,Jigawa,Malam Madori,2,NG1821
+2024_Jun-Aug,Jigawa,Miga,2,NG1822
+2024_Jun-Aug,Jigawa,Ringim,2,NG1823
+2024_Jun-Aug,Jigawa,Roni,2,NG1824
+2024_Jun-Aug,Jigawa,Sule-Tankarkar,2,NG1825
+2024_Jun-Aug,Jigawa,Taura,2,NG1826
+2024_Jun-Aug,Jigawa,Yankwashi,2,NG1827
+2024_Jun-Aug,Kaduna,Birnin-Gwari,2,NG1901
+2024_Jun-Aug,Kaduna,Chikun,2,NG1902
+2024_Jun-Aug,Kaduna,Giwa,2,NG1903
+2024_Jun-Aug,Kaduna,Igabi,2,NG1904
+2024_Jun-Aug,Kaduna,Ikara,2,NG1905
+2024_Jun-Aug,Kaduna,Jaba,2,NG1906
+2024_Jun-Aug,Kaduna,Jema'A,2,NG1907
+2024_Jun-Aug,Kaduna,Kachia,2,NG1908
+2024_Jun-Aug,Kaduna,Kaduna North,2,NG1909
+2024_Jun-Aug,Kaduna,Kaduna South,2,NG1910
+2024_Jun-Aug,Kaduna,Kagarko,2,NG1911
+2024_Jun-Aug,Kaduna,Kajuru,2,NG1912
+2024_Jun-Aug,Kaduna,Kaura,2,NG1913
+2024_Jun-Aug,Kaduna,Kauru,2,NG1914
+2024_Jun-Aug,Kaduna,Kubau,2,NG1915
+2024_Jun-Aug,Kaduna,Kudan,2,NG1916
+2024_Jun-Aug,Kaduna,Lere,2,NG1917
+2024_Jun-Aug,Kaduna,Markafi,2,NG1918
+2024_Jun-Aug,Kaduna,Sabon-Gari,2,NG1919
+2024_Jun-Aug,Kaduna,Sanga,2,NG1920
+2024_Jun-Aug,Kaduna,Soba,2,NG1921
+2024_Jun-Aug,Kaduna,Zango-Kataf,2,NG1922
+2024_Jun-Aug,Kaduna,Zaria,2,NG1923
+2024_Jun-Aug,Kano,Ajingi,2,NG2001
+2024_Jun-Aug,Kano,Albasu,2,NG2002
+2024_Jun-Aug,Kano,Bagwai,2,NG2003
+2024_Jun-Aug,Kano,Bebeji,2,NG2004
+2024_Jun-Aug,Kano,Bichi,2,NG2005
+2024_Jun-Aug,Kano,Bunkure,2,NG2006
+2024_Jun-Aug,Kano,Dala,2,NG2007
+2024_Jun-Aug,Kano,Dambatta,2,NG2008
+2024_Jun-Aug,Kano,Dawakin Kudu,2,NG2009
+2024_Jun-Aug,Kano,Dawakin Tofa,2,NG2010
+2024_Jun-Aug,Kano,Doguwa,2,NG2011
+2024_Jun-Aug,Kano,Fagge,2,NG2012
+2024_Jun-Aug,Kano,Gabasawa,2,NG2013
+2024_Jun-Aug,Kano,Garko,2,NG2014
+2024_Jun-Aug,Kano,Garum Mallam,2,NG2015
+2024_Jun-Aug,Kano,Gaya,2,NG2016
+2024_Jun-Aug,Kano,Gezawa,2,NG2017
+2024_Jun-Aug,Kano,Gwale,2,NG2018
+2024_Jun-Aug,Kano,Gwarzo,2,NG2019
+2024_Jun-Aug,Kano,Kabo,2,NG2020
+2024_Jun-Aug,Kano,Kano Municipal,2,NG2021
+2024_Jun-Aug,Kano,Karaye,2,NG2022
+2024_Jun-Aug,Kano,Kibiya,2,NG2023
+2024_Jun-Aug,Kano,Kiru,2,NG2024
+2024_Jun-Aug,Kano,Kumbotso,2,NG2025
+2024_Jun-Aug,Kano,Kunchi,2,NG2026
+2024_Jun-Aug,Kano,Kura,2,NG2027
+2024_Jun-Aug,Kano,Madobi,2,NG2028
+2024_Jun-Aug,Kano,Makoda,2,NG2029
+2024_Jun-Aug,Kano,Minjibir,2,NG2030
+2024_Jun-Aug,Kano,Nasarawa,2,NG2031
+2024_Jun-Aug,Kano,Rano,2,NG2032
+2024_Jun-Aug,Kano,Rimin Gado,2,NG2033
+2024_Jun-Aug,Kano,Rogo,2,NG2034
+2024_Jun-Aug,Kano,Shanono,2,NG2035
+2024_Jun-Aug,Kano,Sumaila,2,NG2036
+2024_Jun-Aug,Kano,Takai,2,NG2037
+2024_Jun-Aug,Kano,Tarauni,2,NG2038
+2024_Jun-Aug,Kano,Tofa,2,NG2039
+2024_Jun-Aug,Kano,Tsanyawa,2,NG2040
+2024_Jun-Aug,Kano,Tudun Wada,2,NG2041
+2024_Jun-Aug,Kano,Ungogo,2,NG2042
+2024_Jun-Aug,Kano,Warawa,2,NG2043
+2024_Jun-Aug,Kano,Wudil,2,NG2044
+2024_Jun-Aug,Katsina,Bakori,2,NG2101
+2024_Jun-Aug,Katsina,Batagarawa,2,NG2102
+2024_Jun-Aug,Katsina,Batsari,2,NG2103
+2024_Jun-Aug,Katsina,Baure,2,NG2104
+2024_Jun-Aug,Katsina,Bindawa,2,NG2105
+2024_Jun-Aug,Katsina,Charanchi,2,NG2106
+2024_Jun-Aug,Katsina,Dan Musa,2,NG2107
+2024_Jun-Aug,Katsina,Dandume,2,NG2108
+2024_Jun-Aug,Katsina,Danja,2,NG2109
+2024_Jun-Aug,Katsina,Daura,2,NG2110
+2024_Jun-Aug,Katsina,Dutsi,2,NG2111
+2024_Jun-Aug,Katsina,Dutsin-Ma,2,NG2112
+2024_Jun-Aug,Katsina,Faskari,2,NG2113
+2024_Jun-Aug,Katsina,Funtua,2,NG2114
+2024_Jun-Aug,Katsina,Ingawa,2,NG2115
+2024_Jun-Aug,Katsina,Jibia,2,NG2116
+2024_Jun-Aug,Katsina,Kafur,2,NG2117
+2024_Jun-Aug,Katsina,Kaita,2,NG2118
+2024_Jun-Aug,Katsina,Kankara,2,NG2119
+2024_Jun-Aug,Katsina,Kankia,2,NG2120
+2024_Jun-Aug,Katsina,Katsina,2,NG2121
+2024_Jun-Aug,Katsina,Kurfi,2,NG2122
+2024_Jun-Aug,Katsina,Kusada,2,NG2123
+2024_Jun-Aug,Katsina,Mai'Adua,2,NG2124
+2024_Jun-Aug,Katsina,Malumfashi,2,NG2125
+2024_Jun-Aug,Katsina,Mani,2,NG2126
+2024_Jun-Aug,Katsina,Mashi,2,NG2127
+2024_Jun-Aug,Katsina,Matazu,2,NG2128
+2024_Jun-Aug,Katsina,Musawa,2,NG2129
+2024_Jun-Aug,Katsina,Rimi,2,NG2130
+2024_Jun-Aug,Katsina,Sabuwa,2,NG2131
+2024_Jun-Aug,Katsina,Safana,2,NG2132
+2024_Jun-Aug,Katsina,Sandamu,2,NG2133
+2024_Jun-Aug,Katsina,Zango,2,NG2134
+2024_Jun-Aug,Kebbi,Aleiro,2,NG2201
+2024_Jun-Aug,Kebbi,Arewa-Dandi,2,NG2202
+2024_Jun-Aug,Kebbi,Argungu,2,NG2203
+2024_Jun-Aug,Kebbi,Augie,2,NG2204
+2024_Jun-Aug,Kebbi,Bagudo,2,NG2205
+2024_Jun-Aug,Kebbi,Birnin Kebbi,2,NG2206
+2024_Jun-Aug,Kebbi,Bunza,2,NG2207
+2024_Jun-Aug,Kebbi,Dandi,2,NG2208
+2024_Jun-Aug,Kebbi,Fakai,2,NG2209
+2024_Jun-Aug,Kebbi,Gwandu,2,NG2210
+2024_Jun-Aug,Kebbi,Jega,2,NG2211
+2024_Jun-Aug,Kebbi,Kalgo,2,NG2212
+2024_Jun-Aug,Kebbi,Koko/Besse,2,NG2213
+2024_Jun-Aug,Kebbi,Maiyama,2,NG2214
+2024_Jun-Aug,Kebbi,Ngaski,2,NG2215
+2024_Jun-Aug,Kebbi,Sakaba,2,NG2216
+2024_Jun-Aug,Kebbi,Shanga,2,NG2217
+2024_Jun-Aug,Kebbi,Suru,2,NG2218
+2024_Jun-Aug,Kebbi,Wasagu/Danko,2,NG2219
+2024_Jun-Aug,Kebbi,Yauri,2,NG2220
+2024_Jun-Aug,Kebbi,Zuru,2,NG2221
+2024_Jun-Aug,Sokoto,Binji,2,NG3401
+2024_Jun-Aug,Sokoto,Bodinga,2,NG3402
+2024_Jun-Aug,Sokoto,Dange-Shuni,2,NG3403
+2024_Jun-Aug,Sokoto,Gada,2,NG3404
+2024_Jun-Aug,Sokoto,Goronyo,2,NG3406
+2024_Jun-Aug,Sokoto,Gudu,2,NG3407
+2024_Jun-Aug,Sokoto,Gwadabawa,2,NG3405
+2024_Jun-Aug,Sokoto,Illela,2,NG3408
+2024_Jun-Aug,Sokoto,Isa,2,NG3409
+2024_Jun-Aug,Sokoto,Kebbe,2,NG3410
+2024_Jun-Aug,Sokoto,Kware,2,NG3411
+2024_Jun-Aug,Sokoto,Rabah,2,NG3412
+2024_Jun-Aug,Sokoto,Sabon Birni,2,NG3413
+2024_Jun-Aug,Sokoto,Shagari,2,NG3414
+2024_Jun-Aug,Sokoto,Silame,2,NG3415
+2024_Jun-Aug,Sokoto,Sokoto North,2,NG3416
+2024_Jun-Aug,Sokoto,Sokoto South,2,NG3417
+2024_Jun-Aug,Sokoto,Tambuwal,2,NG3418
+2024_Jun-Aug,Sokoto,Tangaza,2,NG3419
+2024_Jun-Aug,Sokoto,Tureta,2,NG3420
+2024_Jun-Aug,Sokoto,Wamako,2,NG3421
+2024_Jun-Aug,Sokoto,Wurno,2,NG3422
+2024_Jun-Aug,Sokoto,Yabo,2,NG3423
+2024_Jun-Aug,Zamfara,Anka,2,NG3701
+2024_Jun-Aug,Zamfara,Bakura,2,NG3702
+2024_Jun-Aug,Zamfara,Birnin Magaji,2,NG3703
+2024_Jun-Aug,Zamfara,Bukkuyum,2,NG3704
+2024_Jun-Aug,Zamfara,Bungudu,2,NG3705
+2024_Jun-Aug,Zamfara,Gummi,2,NG3706
+2024_Jun-Aug,Zamfara,Gusau,2,NG3707
+2024_Jun-Aug,Zamfara,Kaura Namoda,2,NG3708
+2024_Jun-Aug,Zamfara,Maradun,2,NG3709
+2024_Jun-Aug,Zamfara,Maru,2,NG3710
+2024_Jun-Aug,Zamfara,Shinkafi,2,NG3711
+2024_Jun-Aug,Zamfara,Talata Mafara,2,NG3712
+2024_Jun-Aug,Zamfara,Tsafe,2,NG3713
+2024_Jun-Aug,Zamfara,Zurmi,2,NG3714
+2025_Jun-Aug,Jigawa,Auyo,2,NG1801
+2025_Jun-Aug,Jigawa,Babura,2,NG1802
+2025_Jun-Aug,Jigawa,Biriniwa,2,NG1803
+2025_Jun-Aug,Jigawa,Birni Kudu,2,NG1804
+2025_Jun-Aug,Jigawa,Buji,2,NG1805
+2025_Jun-Aug,Jigawa,Dutse,2,NG1806
+2025_Jun-Aug,Jigawa,Gagarawa,2,NG1807
+2025_Jun-Aug,Jigawa,Garki,2,NG1808
+2025_Jun-Aug,Jigawa,Gumel,2,NG1809
+2025_Jun-Aug,Jigawa,Guri,2,NG1810
+2025_Jun-Aug,Jigawa,Gwaram,2,NG1811
+2025_Jun-Aug,Jigawa,Gwiwa,2,NG1812
+2025_Jun-Aug,Jigawa,Hadejia,2,NG1813
+2025_Jun-Aug,Jigawa,Jahun,2,NG1814
+2025_Jun-Aug,Jigawa,Kafin Hausa,2,NG1815
+2025_Jun-Aug,Jigawa,Kaugama,2,NG1816
+2025_Jun-Aug,Jigawa,Kazaure,2,NG1817
+2025_Jun-Aug,Jigawa,Kiri Kasamma,2,NG1818
+2025_Jun-Aug,Jigawa,Kiyawa,2,NG1819
+2025_Jun-Aug,Jigawa,Maigatari,2,NG1820
+2025_Jun-Aug,Jigawa,Malam Madori,2,NG1821
+2025_Jun-Aug,Jigawa,Miga,2,NG1822
+2025_Jun-Aug,Jigawa,Ringim,2,NG1823
+2025_Jun-Aug,Jigawa,Roni,2,NG1824
+2025_Jun-Aug,Jigawa,Sule-Tankarkar,2,NG1825
+2025_Jun-Aug,Jigawa,Taura,2,NG1826
+2025_Jun-Aug,Jigawa,Yankwashi,2,NG1827
+2025_Jun-Aug,Kaduna,Birnin-Gwari,2,NG1901
+2025_Jun-Aug,Kaduna,Chikun,2,NG1902
+2025_Jun-Aug,Kaduna,Giwa,2,NG1903
+2025_Jun-Aug,Kaduna,Igabi,2,NG1904
+2025_Jun-Aug,Kaduna,Ikara,2,NG1905
+2025_Jun-Aug,Kaduna,Jaba,2,NG1906
+2025_Jun-Aug,Kaduna,Kachia,2,NG1908
+2025_Jun-Aug,Kaduna,Kaduna North,2,NG1909
+2025_Jun-Aug,Kaduna,Kaduna South,2,NG1910
+2025_Jun-Aug,Kaduna,Kagarko,2,NG1911
+2025_Jun-Aug,Kaduna,Kajuru,2,NG1912
+2025_Jun-Aug,Kaduna,Kaura,2,NG1913
+2025_Jun-Aug,Kaduna,Kauru,2,NG1914
+2025_Jun-Aug,Kaduna,Kubau,2,NG1915
+2025_Jun-Aug,Kaduna,Kudan,2,NG1916
+2025_Jun-Aug,Kaduna,Lere,2,NG1917
+2025_Jun-Aug,Kaduna,Markafi,2,NG1918
+2025_Jun-Aug,Kaduna,Sabon-Gari,2,NG1919
+2025_Jun-Aug,Kaduna,Sanga,2,NG1920
+2025_Jun-Aug,Kaduna,Soba,2,NG1921
+2025_Jun-Aug,Kaduna,Zango-Kataf,2,NG1922
+2025_Jun-Aug,Kaduna,Zaria,2,NG1923
+2025_Jun-Aug,Kano,Ajingi,2,NG2001
+2025_Jun-Aug,Kano,Albasu,2,NG2002
+2025_Jun-Aug,Kano,Bagwai,2,NG2003
+2025_Jun-Aug,Kano,Bebeji,2,NG2004
+2025_Jun-Aug,Kano,Bichi,2,NG2005
+2025_Jun-Aug,Kano,Bunkure,2,NG2006
+2025_Jun-Aug,Kano,Dambatta,2,NG2008
+2025_Jun-Aug,Kano,Dawakin Tofa,2,NG2010
+2025_Jun-Aug,Kano,Doguwa,2,NG2011
+2025_Jun-Aug,Kano,Gabasawa,2,NG2013
+2025_Jun-Aug,Kano,Garko,2,NG2014
+2025_Jun-Aug,Kano,Garum Mallam,2,NG2015
+2025_Jun-Aug,Kano,Gaya,2,NG2016
+2025_Jun-Aug,Kano,Gezawa,2,NG2017
+2025_Jun-Aug,Kano,Gwale,2,NG2018
+2025_Jun-Aug,Kano,Gwarzo,2,NG2019
+2025_Jun-Aug,Kano,Kabo,2,NG2020
+2025_Jun-Aug,Kano,Kano Municipal,2,NG2021
+2025_Jun-Aug,Kano,Karaye,2,NG2022
+2025_Jun-Aug,Kano,Kibiya,2,NG2023
+2025_Jun-Aug,Kano,Kiru,2,NG2024
+2025_Jun-Aug,Kano,Kumbotso,2,NG2025
+2025_Jun-Aug,Kano,Kunchi,2,NG2026
+2025_Jun-Aug,Kano,Kura,2,NG2027
+2025_Jun-Aug,Kano,Madobi,2,NG2028
+2025_Jun-Aug,Kano,Makoda,2,NG2029
+2025_Jun-Aug,Kano,Minjibir,2,NG2030
+2025_Jun-Aug,Kano,Nasarawa,2,NG2031
+2025_Jun-Aug,Kano,Rano,2,NG2032
+2025_Jun-Aug,Kano,Rimin Gado,2,NG2033
+2025_Jun-Aug,Kano,Rogo,2,NG2034
+2025_Jun-Aug,Kano,Shanono,2,NG2035
+2025_Jun-Aug,Kano,Sumaila,2,NG2036
+2025_Jun-Aug,Kano,Takai,2,NG2037
+2025_Jun-Aug,Kano,Tarauni,2,NG2038
+2025_Jun-Aug,Kano,Tofa,2,NG2039
+2025_Jun-Aug,Kano,Tsanyawa,2,NG2040
+2025_Jun-Aug,Kano,Tudun Wada,2,NG2041
+2025_Jun-Aug,Kano,Ungogo,2,NG2042
+2025_Jun-Aug,Kano,Warawa,2,NG2043
+2025_Jun-Aug,Kano,Wudil,2,NG2044
+2025_Jun-Aug,Katsina,Bakori,2,NG2101
+2025_Jun-Aug,Katsina,Batagarawa,2,NG2102
+2025_Jun-Aug,Katsina,Batsari,2,NG2103
+2025_Jun-Aug,Katsina,Baure,2,NG2104
+2025_Jun-Aug,Katsina,Bindawa,2,NG2105
+2025_Jun-Aug,Katsina,Charanchi,2,NG2106
+2025_Jun-Aug,Katsina,Dan Musa,2,NG2107
+2025_Jun-Aug,Katsina,Dandume,2,NG2108
+2025_Jun-Aug,Katsina,Danja,2,NG2109
+2025_Jun-Aug,Katsina,Daura,2,NG2110
+2025_Jun-Aug,Katsina,Dutsi,2,NG2111
+2025_Jun-Aug,Katsina,Dutsin-Ma,2,NG2112
+2025_Jun-Aug,Katsina,Faskari,2,NG2113
+2025_Jun-Aug,Katsina,Funtua,2,NG2114
+2025_Jun-Aug,Katsina,Ingawa,2,NG2115
+2025_Jun-Aug,Katsina,Jibia,2,NG2116
+2025_Jun-Aug,Katsina,Kafur,2,NG2117
+2025_Jun-Aug,Katsina,Kaita,2,NG2118
+2025_Jun-Aug,Katsina,Kankara,2,NG2119
+2025_Jun-Aug,Katsina,Kankia,2,NG2120
+2025_Jun-Aug,Katsina,Katsina,2,NG2121
+2025_Jun-Aug,Katsina,Kurfi,2,NG2122
+2025_Jun-Aug,Katsina,Kusada,2,NG2123
+2025_Jun-Aug,Katsina,Malumfashi,2,NG2125
+2025_Jun-Aug,Katsina,Mani,2,NG2126
+2025_Jun-Aug,Katsina,Mashi,2,NG2127
+2025_Jun-Aug,Katsina,Matazu,2,NG2128
+2025_Jun-Aug,Katsina,Musawa,2,NG2129
+2025_Jun-Aug,Katsina,Rimi,2,NG2130
+2025_Jun-Aug,Katsina,Sabuwa,2,NG2131
+2025_Jun-Aug,Katsina,Safana,2,NG2132
+2025_Jun-Aug,Katsina,Sandamu,2,NG2133
+2025_Jun-Aug,Katsina,Zango,2,NG2134
+2025_Jun-Aug,Kebbi,Aleiro,2,NG2201
+2025_Jun-Aug,Kebbi,Arewa-Dandi,2,NG2202
+2025_Jun-Aug,Kebbi,Argungu,2,NG2203
+2025_Jun-Aug,Kebbi,Augie,2,NG2204
+2025_Jun-Aug,Kebbi,Bagudo,2,NG2205
+2025_Jun-Aug,Kebbi,Birnin Kebbi,2,NG2206
+2025_Jun-Aug,Kebbi,Bunza,2,NG2207
+2025_Jun-Aug,Kebbi,Dandi,2,NG2208
+2025_Jun-Aug,Kebbi,Fakai,2,NG2209
+2025_Jun-Aug,Kebbi,Gwandu,2,NG2210
+2025_Jun-Aug,Kebbi,Jega,2,NG2211
+2025_Jun-Aug,Kebbi,Kalgo,2,NG2212
+2025_Jun-Aug,Kebbi,Koko/Besse,2,NG2213
+2025_Jun-Aug,Kebbi,Maiyama,2,NG2214
+2025_Jun-Aug,Kebbi,Ngaski,2,NG2215
+2025_Jun-Aug,Kebbi,Sakaba,2,NG2216
+2025_Jun-Aug,Kebbi,Shanga,2,NG2217
+2025_Jun-Aug,Kebbi,Suru,2,NG2218
+2025_Jun-Aug,Kebbi,Wasagu/Danko,2,NG2219
+2025_Jun-Aug,Kebbi,Yauri,2,NG2220
+2025_Jun-Aug,Kebbi,Zuru,2,NG2221
+2025_Jun-Aug,Sokoto,Binji,2,NG3401
+2025_Jun-Aug,Sokoto,Bodinga,2,NG3402
+2025_Jun-Aug,Sokoto,Dange-Shuni,2,NG3403
+2025_Jun-Aug,Sokoto,Gada,2,NG3404
+2025_Jun-Aug,Sokoto,Goronyo,2,NG3406
+2025_Jun-Aug,Sokoto,Gudu,2,NG3407
+2025_Jun-Aug,Sokoto,Gwadabawa,2,NG3405
+2025_Jun-Aug,Sokoto,Illela,2,NG3408
+2025_Jun-Aug,Sokoto,Isa,2,NG3409
+2025_Jun-Aug,Sokoto,Kebbe,2,NG3410
+2025_Jun-Aug,Sokoto,Kware,2,NG3411
+2025_Jun-Aug,Sokoto,Rabah,2,NG3412
+2025_Jun-Aug,Sokoto,Sabon Birni,2,NG3413
+2025_Jun-Aug,Sokoto,Shagari,2,NG3414
+2025_Jun-Aug,Sokoto,Silame,2,NG3415
+2025_Jun-Aug,Sokoto,Sokoto North,2,NG3416
+2025_Jun-Aug,Sokoto,Sokoto South,2,NG3417
+2025_Jun-Aug,Sokoto,Tambuwal,2,NG3418
+2025_Jun-Aug,Sokoto,Tangaza,2,NG3419
+2025_Jun-Aug,Sokoto,Tureta,2,NG3420
+2025_Jun-Aug,Sokoto,Wamako,2,NG3421
+2025_Jun-Aug,Sokoto,Wurno,2,NG3422
+2025_Jun-Aug,Sokoto,Yabo,2,NG3423
+2025_Jun-Aug,Zamfara,Anka,2,NG3701
+2025_Jun-Aug,Zamfara,Bakura,2,NG3702
+2025_Jun-Aug,Zamfara,Birnin Magaji,2,NG3703
+2025_Jun-Aug,Zamfara,Bukkuyum,2,NG3704
+2025_Jun-Aug,Zamfara,Bungudu,2,NG3705
+2025_Jun-Aug,Zamfara,Gummi,2,NG3706
+2025_Jun-Aug,Zamfara,Gusau,2,NG3707
+2025_Jun-Aug,Zamfara,Kaura Namoda,2,NG3708
+2025_Jun-Aug,Zamfara,Maradun,2,NG3709
+2025_Jun-Aug,Zamfara,Maru,2,NG3710
+2025_Jun-Aug,Zamfara,Shinkafi,2,NG3711
+2025_Jun-Aug,Zamfara,Talata Mafara,2,NG3712
+2025_Jun-Aug,Zamfara,Tsafe,2,NG3713
+2025_Jun-Aug,Zamfara,Zurmi,2,NG3714

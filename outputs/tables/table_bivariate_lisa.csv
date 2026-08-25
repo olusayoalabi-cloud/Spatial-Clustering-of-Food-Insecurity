@@ -1,0 +1,4 @@
+pair,fdr_cutoff,n_sig,n_hh
+v1_ch_chronicity x v3_malaria,0.016397849462365593,61,19
+v1_ch_chronicity x v4_traveltime,0.0034946236559139786,13,2
+v3_malaria x v4_traveltime,0.0034946236559139786,13,5

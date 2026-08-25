@@ -1,0 +1,44 @@
+# Raw data: large public downloads, reproducible from the sources listed in
+# README.md's data acquisition checklist. Not tracked -- see README section 2.
+data/raw/
+
+# Interim cache (e.g. pop_all.tif, rebuilt automatically by cached_pop_all()).
+data/interim/
+
+# data/processed/ IS tracked -- it's the small, final panel output
+# (panel_final.gpkg, lga_assignments.csv), not raw input.
+
+# Unrelated loose downloads sitting in the project root, not part of the
+# pipeline or referenced by any script.
+files (*.zip
+
+# Stale pre-fix duplicates of R/01_build_layers.R and R/01a_ch_diagnostic.R,
+# left over in the project root from before the debugging pass. The real,
+# fixed scripts live in R/ -- these root copies still have the original bugs
+# (adm2_pcod2, blank-row filter, etc.) and would mislead anyone who ran them.
+/01_build_layers.R
+/01a_ch_diagnostic.R
+
+# Stale/retracted output tables. 05_characterise_and_report.R no longer
+# writes any of these three -- table3b_descriptor_effect_sizes.csv and
+# table6_access_descriptive_only.csv replaced them. table6b in particular
+# is the RETRACTED circular access test (see docs/CORRECTION_2026-08-19b.md
+# and MANUSCRIPT_OUTLINE.md §3.6) -- it must not ship in a public repo
+# looking like a live result.
+outputs/tables/table3b_kruskal.csv
+outputs/tables/table6_access_axis.csv
+outputs/tables/table6b_access_test.csv
+
+# R
+.Rhistory
+.Rdata
+.Rproj.user/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# OS cruft
+.DS_Store
+Thumbs.db

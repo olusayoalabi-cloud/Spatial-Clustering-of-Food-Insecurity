@@ -1,0 +1,5 @@
+metric,value
+adjusted_rand_index,0.8486748085126496
+n_movers_matched,42
+n_movers_naive_do_not_report,87
+k,4
